@@ -1,0 +1,12 @@
+BasedOnStyle: LLVM
+BreakBeforeBraces: Allman
+IndentWidth: 4
+ContinuationIndentWidth: 4
+UseTab: Never
+PointerAlignment: Middle
+SpaceBeforeParens: ControlStatements
+AllowShortFunctionsOnASingleLine: None
+AllowShortIfStatementsOnASingleLine: WithoutElse
+SortIncludes: Never
+ColumnLimit: 100
+LineEnding: LF
